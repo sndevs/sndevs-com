@@ -1,0 +1,56 @@
+/* ==========================================================================
+   SNDevs skin
+   ========================================================================== */
+
+/* Brand colors */
+$sndevs-blue:    #2B78C2;
+$sndevs-teal:    #2DCCCD;
+$sndevs-gold:    #E8A838;
+$sndevs-pink:    #D44088;
+$sndevs-green:   #7AB648;
+
+/* A11y text variants */
+$teal-dark:      #1A8F8F;
+$amber-dark:     #9A6D1A;
+$olive-dark:     #4D7A2E;
+
+/* Surfaces */
+$background-color:        #FFFFFF;
+$code-background-color:   #F5F5F5;
+$text-color:              #222222;
+$muted-text-color:        #555555;
+$border-color:            #DDDDDD;
+$form-background-color:   #F5F5F5;
+$footer-background-color: #2C2C2C;
+
+/* Primary/action colors */
+$primary-color:  $sndevs-blue;
+$success-color:  $sndevs-green;
+$warning-color:  $sndevs-gold;
+$danger-color:   $sndevs-pink;
+$info-color:     $sndevs-teal;
+
+/* Links */
+$link-color:              $sndevs-blue;
+$link-color-hover:        darken($sndevs-blue, 15%);
+$link-color-visited:      lighten($sndevs-blue, 10%);
+$masthead-link-color:     #222222;
+$masthead-link-color-hover: $sndevs-blue;
+
+/* Syntax highlighting (base16 — light theme) */
+$base00: #FFFFFF;
+$base01: #F5F5F5;
+$base02: #DDDDDD;
+$base03: #999999;
+$base04: #555555;
+$base05: #222222;
+$base06: #111111;
+$base07: #000000;
+$base08: #D44088;  /* pink — errors, deletions */
+$base09: #E8A838;  /* gold — numbers, constants */
+$base0a: #9A6D1A;  /* amber dark — classes, search highlight */
+$base0b: #4D7A2E;  /* olive dark — strings, additions */
+$base0c: #1A8F8F;  /* teal dark — regex, escape chars */
+$base0d: #2B78C2;  /* blue — functions, methods */
+$base0e: #D44088;  /* pink — keywords, tags */
+$base0f: #9A6D1A;  /* amber dark — deprecated */

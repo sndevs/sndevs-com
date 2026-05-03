@@ -1,1 +1,99 @@
-theme: jekyll-theme-minimal
+# Site settings
+title: "SNDevs"
+subtitle: "Info on our online neighborhood"
+email:
+description: >-
+  The ServiceNow developer community on Slack.
+url: "https://sndevs.com"
+minimal_mistakes_skin: "sndevs"
+search: true
+locale: "en-US"
+
+# Build settings
+markdown: kramdown
+remote_theme: mmistakes/minimal-mistakes
+
+# Outputting
+permalink: /posts/:title/
+paginate: 5
+paginate_path: /page:num/
+timezone: Etc/UTC
+
+include:
+  - _pages
+
+exclude:
+  - mgt
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jemoji
+  - jekyll-include-cache
+
+# Site Author (sidebar)
+author:
+  name: "SNDevs"
+  avatar: "/assets/images/sndevs-logo.png"
+  bio: "The ServiceNow developer community"
+  links:
+    - label: "Slack"
+      icon: "fab fa-fw fa-slack"
+      url: "https://sndevs.slack.com/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/sndevs"
+    - label: "Mastodon"
+      icon: "fab fa-fw fa-mastodon"
+      url: "https://social.sndevs.com/"
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter"
+      url: "https://twitter.com/sndevs"
+
+# Footer
+footer:
+  links:
+    - label: "Slack"
+      icon: "fab fa-fw fa-slack"
+      url: "https://sndevs.slack.com/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/sndevs"
+    - label: "Mastodon"
+      icon: "fab fa-fw fa-mastodon"
+      url: "https://social.sndevs.com/"
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter"
+      url: "https://twitter.com/sndevs"
+
+# Reading
+show_date: true
+read_time: true
+words_per_minute: 200
+
+# Defaults
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
